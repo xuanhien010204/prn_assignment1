@@ -1,0 +1,28 @@
+﻿@model BusinessObjects.DATA.Tag
+
+@{
+    ViewData["Title"] = "Chi tiết hashtag";
+}
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-12 col-md-8 col-lg-6">
+            <div class="card mt-4 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Chi tiết HashTag</h5>
+                    <dl class="row mt-3">
+                        <dt class="col-sm-4">Tên</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(m => m.TagName)</dd>
+
+                        <dt class="col-sm-4">Ghi chú</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(m => m.Note)</dd>
+                    </dl>
+                    <div class="d-flex justify-content-between">
+                        <a asp-action="Edit" asp-route-id="@Model?.TagId" class="btn btn-outline-secondary">Sửa</a>
+                        <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

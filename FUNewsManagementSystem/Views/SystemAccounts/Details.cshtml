@@ -1,0 +1,34 @@
+﻿@model BusinessObjects.DATA.SystemAccount
+
+@{
+    ViewData["Title"] = "System Account Details";
+}
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-12 col-md-8 col-lg-6">
+            <div class="card mt-4 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">System Account Details</h5>
+                    <dl class="row mt-3">
+                        <dt class="col-sm-4">Name</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.AccountName)</dd>
+
+                        <dt class="col-sm-4">Email</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.AccountEmail)</dd>
+
+                        <dt class="col-sm-4">Role</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.AccountRole)</dd>
+
+                        <dt class="col-sm-4">Password</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(model => model.AccountPassword)</dd>
+                    </dl>
+                    <div class="d-flex justify-content-between">
+                        <a asp-action="Edit" asp-route-id="@Model?.AccountId" class="btn btn-outline-secondary">Edit</a>
+                        <a asp-action="Index" class="btn btn-secondary">Back</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

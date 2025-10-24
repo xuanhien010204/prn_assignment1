@@ -1,0 +1,31 @@
+﻿@model BusinessObjects.DATA.Tag
+
+@{
+    ViewData["Title"] = "Xóa hashtag";
+}
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-12 col-md-8 col-lg-6">
+            <div class="card mt-4 shadow-sm border-danger">
+                <div class="card-body">
+                    <h5 class="card-title text-danger">Xác nhận xóa HashTag</h5>
+                    <p>Bạn có chắc muốn xóa HashTag này không?</p>
+                    <dl class="row">
+                        <dt class="col-sm-4">Tên</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(m => m.TagName)</dd>
+                        <dt class="col-sm-4">Ghi chú</dt>
+                        <dd class="col-sm-8">@Html.DisplayFor(m => m.Note)</dd>
+                    </dl>
+                    <form asp-action="Delete">
+                        <input type="hidden" asp-for="TagId" />
+                        <div class="d-flex justify-content-between">
+                            <a asp-action="Index" class="btn btn-outline-secondary">Hủy</a>
+                            <button type="submit" class="btn btn-danger">Xóa</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
